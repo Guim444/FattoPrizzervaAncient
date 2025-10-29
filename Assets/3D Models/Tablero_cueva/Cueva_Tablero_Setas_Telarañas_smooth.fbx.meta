@@ -1,0 +1,195 @@
+fileFormatVersion: 2
+guid: 7dabcce7a09f3be4bbfde42b27f72c89
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: Cueva
+    100002: //RootNode
+    100004: Tauler_Cova:Cueva
+    100006: Tauler_Cova:Cueva_Tablero
+    100008: Tauler_Cova:Grup_setas1
+    100010: Tauler_Cova:GrupSetas
+    100012: Tauler_Cova:Seta_Lila1
+    100014: Tauler_Cova:SetaLila
+    100016: Tauler_Cova:SetaLila1
+    100018: Tauler_Cova:SetaLila2
+    100020: Tauler_Cova:SetaLila3
+    100022: Tauler_Cova:SetaLila5
+    100024: Tauler_Cova:SetaLila6
+    100026: Tauler_Cova:SetaLila7
+    100028: Tauler_Cova:Setas
+    100030: Tauler_Cova:Setas_Lilas
+    100032: Tauler_Cova:Tablero
+    100034: Tauler_Cova:Telaranyes1
+    100036: Tauler_Cova:Telaranyes1 1
+    100038: Tauler_Cova:Telaranyes2
+    100040: Tauler_Cova:Telaranyes3
+    100042: Tauler_Cova:Telaranyes4
+    100044: Tauler_Cova:Telaranyes5
+    100046: Tauler_Cova:Telaranyes6
+    100048: Tauler_Cova:Telaranyes7
+    100050: Tauler_Cova:Telaranyes8
+    100052: "Tauler_Cova:Telara\xF1as"
+    100054: Tauler_Cova:transform1
+    100056: Tauler_Cova:transform10
+    100058: Tauler_Cova:transform11
+    100060: Tauler_Cova:transform12
+    100062: Tauler_Cova:transform13
+    100064: Tauler_Cova:transform14
+    100066: Tauler_Cova:transform15
+    100068: Tauler_Cova:transform16
+    100070: Tauler_Cova:transform17
+    100072: Tauler_Cova:transform18
+    100074: Tauler_Cova:transform19
+    100076: Tauler_Cova:transform2
+    100078: Tauler_Cova:transform20
+    100080: Tauler_Cova:transform3
+    100082: Tauler_Cova:transform4
+    100084: Tauler_Cova:transform5
+    100086: Tauler_Cova:transform6
+    100088: Tauler_Cova:transform7
+    100090: Tauler_Cova:transform8
+    100092: Tauler_Cova:transform9
+    400000: Cueva
+    400002: //RootNode
+    400004: Tauler_Cova:Cueva
+    400006: Tauler_Cova:Cueva_Tablero
+    400008: Tauler_Cova:Grup_setas1
+    400010: Tauler_Cova:GrupSetas
+    400012: Tauler_Cova:Seta_Lila1
+    400014: Tauler_Cova:SetaLila
+    400016: Tauler_Cova:SetaLila1
+    400018: Tauler_Cova:SetaLila2
+    400020: Tauler_Cova:SetaLila3
+    400022: Tauler_Cova:SetaLila5
+    400024: Tauler_Cova:SetaLila6
+    400026: Tauler_Cova:SetaLila7
+    400028: Tauler_Cova:Setas
+    400030: Tauler_Cova:Setas_Lilas
+    400032: Tauler_Cova:Tablero
+    400034: Tauler_Cova:Telaranyes1
+    400036: Tauler_Cova:Telaranyes1 1
+    400038: Tauler_Cova:Telaranyes2
+    400040: Tauler_Cova:Telaranyes3
+    400042: Tauler_Cova:Telaranyes4
+    400044: Tauler_Cova:Telaranyes5
+    400046: Tauler_Cova:Telaranyes6
+    400048: Tauler_Cova:Telaranyes7
+    400050: Tauler_Cova:Telaranyes8
+    400052: "Tauler_Cova:Telara\xF1as"
+    400054: Tauler_Cova:transform1
+    400056: Tauler_Cova:transform10
+    400058: Tauler_Cova:transform11
+    400060: Tauler_Cova:transform12
+    400062: Tauler_Cova:transform13
+    400064: Tauler_Cova:transform14
+    400066: Tauler_Cova:transform15
+    400068: Tauler_Cova:transform16
+    400070: Tauler_Cova:transform17
+    400072: Tauler_Cova:transform18
+    400074: Tauler_Cova:transform19
+    400076: Tauler_Cova:transform2
+    400078: Tauler_Cova:transform20
+    400080: Tauler_Cova:transform3
+    400082: Tauler_Cova:transform4
+    400084: Tauler_Cova:transform5
+    400086: Tauler_Cova:transform6
+    400088: Tauler_Cova:transform7
+    400090: Tauler_Cova:transform8
+    400092: Tauler_Cova:transform9
+    2100000: Tauler_Cova_blinn14
+    2100002: Tauler_Cova_blinn13
+    2100004: Tauler_Cova_blinn15
+    2100006: Tauler_Cova_blinn6
+    2100008: Tauler_Cova_blinn3
+    2100010: Tauler_Cova_lambert5
+    2100012: lambert38
+    2300000: Tauler_Cova:Telaranyes1
+    3300000: Tauler_Cova:Telaranyes1
+    4300000: Tauler_Cova:Telaranyes1
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

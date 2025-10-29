@@ -1,0 +1,153 @@
+fileFormatVersion: 2
+guid: 54e0f46f4f627bd458aa3f7b28deb879
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: //RootNode
+    100002: Tauler_Cova:Cueva
+    100004: Tauler_Cova:Cueva_Tablero
+    100006: Tauler_Cova:Tablero
+    100008: Tauler_Cova:Telaranyes1
+    100010: Tauler_Cova:Telaranyes2
+    100012: Tauler_Cova:Telaranyes3
+    100014: Tauler_Cova:Telaranyes4
+    100016: Tauler_Cova:Telaranyes5
+    100018: Tauler_Cova:Telaranyes6
+    100020: Tauler_Cova:Telaranyes7
+    100022: Tauler_Cova:Telaranyes8
+    100024: "Tauler_Cova:Telara\xF1as"
+    400000: //RootNode
+    400002: Tauler_Cova:Cueva
+    400004: Tauler_Cova:Cueva_Tablero
+    400006: Tauler_Cova:Tablero
+    400008: Tauler_Cova:Telaranyes1
+    400010: Tauler_Cova:Telaranyes2
+    400012: Tauler_Cova:Telaranyes3
+    400014: Tauler_Cova:Telaranyes4
+    400016: Tauler_Cova:Telaranyes5
+    400018: Tauler_Cova:Telaranyes6
+    400020: Tauler_Cova:Telaranyes7
+    400022: Tauler_Cova:Telaranyes8
+    400024: "Tauler_Cova:Telara\xF1as"
+    2100000: Tauler_Cova_blinn22
+    2100002: Tauler_Cova_blinn23
+    2100004: Tauler_Cova_blinn24
+    2100006: Tauler_Cova_blinn25
+    2100008: Tauler_Cova_blinn26
+    2100010: lambert68
+    2300000: Tauler_Cova:Cueva
+    2300002: Tauler_Cova:Tablero
+    2300004: Tauler_Cova:Telaranyes1
+    2300006: Tauler_Cova:Telaranyes2
+    2300008: Tauler_Cova:Telaranyes3
+    2300010: Tauler_Cova:Telaranyes4
+    2300012: Tauler_Cova:Telaranyes5
+    2300014: Tauler_Cova:Telaranyes6
+    2300016: Tauler_Cova:Telaranyes7
+    2300018: Tauler_Cova:Telaranyes8
+    3300000: Tauler_Cova:Cueva
+    3300002: Tauler_Cova:Tablero
+    3300004: Tauler_Cova:Telaranyes1
+    3300006: Tauler_Cova:Telaranyes2
+    3300008: Tauler_Cova:Telaranyes3
+    3300010: Tauler_Cova:Telaranyes4
+    3300012: Tauler_Cova:Telaranyes5
+    3300014: Tauler_Cova:Telaranyes6
+    3300016: Tauler_Cova:Telaranyes7
+    3300018: Tauler_Cova:Telaranyes8
+    4300000: Tauler_Cova:Telaranyes1
+    4300002: Tauler_Cova:Telaranyes2
+    4300004: Tauler_Cova:Telaranyes3
+    4300006: Tauler_Cova:Telaranyes4
+    4300008: Tauler_Cova:Telaranyes5
+    4300010: Tauler_Cova:Telaranyes6
+    4300012: Tauler_Cova:Telaranyes7
+    4300014: Tauler_Cova:Telaranyes8
+    4300016: Tauler_Cova:Cueva
+    4300018: Tauler_Cova:Tablero
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

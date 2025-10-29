@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: f4ae2b24d6c573344bcada380119f7e6
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: //RootNode
+    100002: grp_nurbsCircle1
+    100004: grp_nurbsCircle14
+    100006: grp_nurbsCircle15
+    100008: grp_nurbsCircle16
+    100010: grp_nurbsCircle17
+    100012: grp_nurbsCircle18
+    100014: grp_nurbsCircle19
+    100016: grp_nurbsCircle20
+    100018: ikHandle1
+    100020: ikHandle2
+    100022: joint2
+    100024: joint3
+    100026: joint4
+    100028: joint5
+    100030: joint6
+    100032: joint7
+    100034: Joint_Principal
+    100036: Joints
+    100038: nurbsCircle1
+    100040: nurbsCircle14
+    100042: nurbsCircle15
+    100044: nurbsCircle16
+    100046: nurbsCircle17
+    100048: nurbsCircle18
+    100050: nurbsCircle19
+    100052: nurbsCircle20
+    100054: plantita_salto_bueno2:Arrels
+    100056: plantita_salto_bueno2:Arrels 1
+    100058: plantita_salto_bueno2:defe_base
+    100060: plantita_salto_bueno2:defe_der_2
+    100062: plantita_salto_bueno2:defe_der_3
+    100064: plantita_salto_bueno2:defe_der_4
+    100066: plantita_salto_bueno2:defe_der_5
+    100068: plantita_salto_bueno2:defe_der_6
+    100070: plantita_salto_bueno2:defe_der_7
+    100072: plantita_salto_bueno2:defe_der_sec_1
+    100074: plantita_salto_bueno2:defe_der_sec_2
+    100076: plantita_salto_bueno2:defe_der_sec_3
+    100078: plantita_salto_bueno2:defe_der_sec_4
+    100080: plantita_salto_bueno2:defe_der_sec_5
+    100082: plantita_salto_bueno2:defe_der_sec_6
+    100084: plantita_salto_bueno2:defe_izq_10
+    100086: plantita_salto_bueno2:defe_izq_3
+    100088: plantita_salto_bueno2:defe_izq_4
+    100090: plantita_salto_bueno2:defe_izq_5
+    100092: plantita_salto_bueno2:defe_izq_6
+    100094: plantita_salto_bueno2:defe_izq_7
+    100096: plantita_salto_bueno2:defe_izq_8
+    100098: plantita_salto_bueno2:defe_izq_9
+    100100: plantita_salto_bueno2:Flor
+    100102: plantita_salto_bueno2:grp_nurbsCircle10
+    100104: plantita_salto_bueno2:grp_nurbsCircle11
+    100106: plantita_salto_bueno2:grp_nurbsCircle12
+    100108: plantita_salto_bueno2:grp_nurbsCircle2
+    100110: plantita_salto_bueno2:grp_nurbsCircle22
+    100112: plantita_salto_bueno2:grp_nurbsCircle23
+    100114: plantita_salto_bueno2:grp_nurbsCircle24
+    100116: plantita_salto_bueno2:grp_nurbsCircle25
+    100118: plantita_salto_bueno2:grp_nurbsCircle26
+    100120: plantita_salto_bueno2:grp_nurbsCircle27
+    100122: plantita_salto_bueno2:grp_nurbsCircle28
+    100124: plantita_salto_bueno2:grp_nurbsCircle29
+    100126: plantita_salto_bueno2:grp_nurbsCircle3
+    100128: plantita_salto_bueno2:grp_nurbsCircle30
+    100130: plantita_salto_bueno2:grp_nurbsCircle31
+    100132: plantita_salto_bueno2:grp_nurbsCircle32
+    100134: plantita_salto_bueno2:grp_nurbsCircle33
+    100136: plantita_salto_bueno2:grp_nurbsCircle34
+    100138: plantita_salto_bueno2:grp_nurbsCircle35
+    100140: plantita_salto_bueno2:grp_nurbsCircle36
+    100142: plantita_salto_bueno2:grp_nurbsCircle37
+    100144: plantita_salto_bueno2:grp_nurbsCircle38
+    100146: plantita_salto_bueno2:grp_nurbsCircle39
+    100148: plantita_salto_bueno2:grp_nurbsCircle4
+    100150: plantita_salto_bueno2:grp_nurbsCircle40
+    100152: plantita_salto_bueno2:grp_nurbsCircle41
+    100154: plantita_salto_bueno2:grp_nurbsCircle42
+    100156: plantita_salto_bueno2:grp_nurbsCircle43
+    100158: plantita_salto_bueno2:grp_nurbsCircle44
+    100160: plantita_salto_bueno2:grp_nurbsCircle45
+    100162: plantita_salto_bueno2:grp_nurbsCircle46
+    100164: plantita_salto_bueno2:grp_nurbsCircle47
+    100166: plantita_salto_bueno2:grp_nurbsCircle48
+    100168: plantita_salto_bueno2:grp_nurbsCircle49
+    100170: plantita_salto_bueno2:grp_nurbsCircle5
+    100172: plantita_salto_bueno2:grp_nurbsCircle50
+    100174: plantita_salto_bueno2:grp_nurbsCircle51
+    100176: plantita_salto_bueno2:grp_nurbsCircle52
+    100178: plantita_salto_bueno2:grp_nurbsCircle53
+    100180: plantita_salto_bueno2:grp_nurbsCircle54
+    100182: plantita_salto_bueno2:grp_nurbsCircle55
+    100184: plantita_salto_bueno2:grp_nurbsCircle56
+    100186: plantita_salto_bueno2:grp_nurbsCircle57
+    100188: plantita_salto_bueno2:grp_nurbsCircle58
+    100190: plantita_salto_bueno2:grp_nurbsCircle59
+    100192: plantita_salto_bueno2:grp_nurbsCircle6
+    100194: plantita_salto_bueno2:grp_nurbsCircle60
+    100196: plantita_salto_bueno2:grp_nurbsCircle61
+    100198: plantita_salto_bueno2:grp_nurbsCircle62
+    100200: plantita_salto_bueno2:grp_nurbsCircle63
+    100202: plantita_salto_bueno2:grp_nurbsCircle64
+    100204: plantita_salto_bueno2:grp_nurbsCircle65
+    100206: plantita_salto_bueno2:grp_nurbsCircle66
+    100208: plantita_salto_bueno2:grp_nurbsCircle67
+    100210: plantita_salto_bueno2:grp_nurbsCircle68
+    100212: plantita_salto_bueno2:grp_nurbsCircle69
+    100214: plantita_salto_bueno2:grp_nurbsCircle7
+    100216: plantita_salto_bueno2:grp_nurbsCircle70
+    100218: plantita_salto_bueno2:grp_nurbsCircle71
+    100220: plantita_salto_bueno2:grp_nurbsCircle72
+    100222: plantita_salto_bueno2:grp_nurbsCircle73
+    100224: plantita_salto_bueno2:grp_nurbsCircle74
+    100226: plantita_salto_bueno2:grp_nurbsCircle75
+    100228: plantita_salto_bueno2:grp_nurbsCircle76
+    100230: plantita_salto_bueno2:grp_nurbsCircle77
+    100232: plantita_salto_bueno2:grp_nurbsCircle78
+    100234: plantita_salto_bueno2:grp_nurbsCircle79
+    100236: plantita_salto_bueno2:grp_nurbsCircle8
+    100238: plantita_salto_bueno2:grp_nurbsCircle80
+    100240: plantita_salto_bueno2:grp_nurbsCircle81
+    100242: plantita_salto_bueno2:grp_nurbsCircle82
+    100244: plantita_salto_bueno2:grp_nurbsCircle9
+    100246: plantita_salto_bueno2:joint1
+    100248: plantita_salto_bueno2:joint10
+    100250: plantita_salto_bueno2:joint11
+    100252: plantita_salto_bueno2:joint12
+    100254: plantita_salto_bueno2:joint13
+    100256: plantita_salto_bueno2:joint14
+    100258: plantita_salto_bueno2:joint15
+    100260: plantita_salto_bueno2:joint16
+    100262: plantita_salto_bueno2:joint17
+    100264: plantita_salto_bueno2:joint18
+    100266: plantita_salto_bueno2:joint19
+    100268: plantita_salto_bueno2:joint2
+    100270: plantita_salto_bueno2:joint2 1
+    100272: plantita_salto_bueno2:joint2 2
+    100274: plantita_salto_bueno2:joint2 3
+    100276: plantita_salto_bueno2:joint2 4
+    100278: plantita_salto_bueno2:joint2 5
+    100280: plantita_salto_bueno2:joint2 6
+    100282: plantita_salto_bueno2:joint20
+    100284: plantita_salto_bueno2:joint21
+    100286: plantita_salto_bueno2:joint22
+    100288: plantita_salto_bueno2:joint23
+    100290: plantita_salto_bueno2:joint24
+    100292: plantita_salto_bueno2:joint25
+    100294: plantita_salto_bueno2:joint26
+    100296: plantita_salto_bueno2:joint27
+    100298: plantita_salto_bueno2:joint28
+    100300: plantita_salto_bueno2:joint29
+    100302: plantita_salto_bueno2:joint3
+    100304: plantita_salto_bueno2:joint3 1
+    100306: plantita_salto_bueno2:joint3 2
+    100308: plantita_salto_bueno2:joint3 3
+    100310: plantita_salto_bueno2:joint3 4
+    100312: plantita_salto_bueno2:joint3 5
+    100314: plantita_salto_bueno2:joint3 6
+    100316: plantita_salto_bueno2:joint30
+    100318: plantita_salto_bueno2:joint31
+    100320: plantita_salto_bueno2:joint32
+    100322: plantita_salto_bueno2:joint33
+    100324: plantita_salto_bueno2:joint34
+    100326: plantita_salto_bueno2:joint35
+    100328: plantita_salto_bueno2:joint36
+    100330: plantita_salto_bueno2:joint37
+    100332: plantita_salto_bueno2:joint38
+    100334: plantita_salto_bueno2:joint39
+    100336: plantita_salto_bueno2:joint4
+    100338: plantita_salto_bueno2:joint4 1
+    100340: plantita_salto_bueno2:joint4 2
+    100342: plantita_salto_bueno2:joint4 3
+    100344: plantita_salto_bueno2:joint4 4
+    100346: plantita_salto_bueno2:joint4 5
+    100348: plantita_salto_bueno2:joint4 6
+    100350: plantita_salto_bueno2:joint40
+    100352: plantita_salto_bueno2:joint41
+    100354: plantita_salto_bueno2:joint5
+    100356: plantita_salto_bueno2:joint5 1
+    100358: plantita_salto_bueno2:joint5 2
+    100360: plantita_salto_bueno2:joint5 3
+    100362: plantita_salto_bueno2:joint5 4
+    100364: plantita_salto_bueno2:joint5 5
+    100366: plantita_salto_bueno2:joint5 6
+    100368: plantita_salto_bueno2:joint6
+    100370: plantita_salto_bueno2:joint6 1
+    100372: plantita_salto_bueno2:joint6 2
+    100374: plantita_salto_bueno2:joint6 3
+    100376: plantita_salto_bueno2:joint6 4
+    100378: plantita_salto_bueno2:joint6 5
+    100380: plantita_salto_bueno2:joint6 6
+    100382: plantita_salto_bueno2:joint6 7
+    100384: plantita_salto_bueno2:joint7
+    100386: plantita_salto_bueno2:joint7 1
+    100388: plantita_salto_bueno2:joint7 2
+    100390: plantita_salto_bueno2:joint7 3
+    100392: plantita_salto_bueno2:joint7 4
+    100394: plantita_salto_bueno2:joint7 5
+    100396: plantita_salto_bueno2:joint7 6
+    100398: plantita_salto_bueno2:joint7 7
+    100400: plantita_salto_bueno2:joint8
+    100402: plantita_salto_bueno2:joint9
+    100404: plantita_salto_bueno2:nurbsCircle10
+    100406: plantita_salto_bueno2:nurbsCircle11
+    100408: plantita_salto_bueno2:nurbsCircle12
+    100410: plantita_salto_bueno2:nurbsCircle2
+    100412: plantita_salto_bueno2:nurbsCircle22
+    100414: plantita_salto_bueno2:nurbsCircle23
+    100416: plantita_salto_bueno2:nurbsCircle24
+    100418: plantita_salto_bueno2:nurbsCircle25
+    100420: plantita_salto_bueno2:nurbsCircle26
+    100422: plantita_salto_bueno2:nurbsCircle27
+    100424: plantita_salto_bueno2:nurbsCircle28
+    100426: plantita_salto_bueno2:nurbsCircle29
+    100428: plantita_salto_bueno2:nurbsCircle3
+    100430: plantita_salto_bueno2:nurbsCircle30
+    100432: plantita_salto_bueno2:nurbsCircle31
+    100434: plantita_salto_bueno2:nurbsCircle32
+    100436: plantita_salto_bueno2:nurbsCircle33
+    100438: plantita_salto_bueno2:nurbsCircle34
+    100440: plantita_salto_bueno2:nurbsCircle35
+    100442: plantita_salto_bueno2:nurbsCircle36
+    100444: plantita_salto_bueno2:nurbsCircle37
+    100446: plantita_salto_bueno2:nurbsCircle38
+    100448: plantita_salto_bueno2:nurbsCircle39
+    100450: plantita_salto_bueno2:nurbsCircle4
+    100452: plantita_salto_bueno2:nurbsCircle40
+    100454: plantita_salto_bueno2:nurbsCircle41
+    100456: plantita_salto_bueno2:nurbsCircle42
+    100458: plantita_salto_bueno2:nurbsCircle43
+    100460: plantita_salto_bueno2:nurbsCircle44
+    100462: plantita_salto_bueno2:nurbsCircle45
+    100464: plantita_salto_bueno2:nurbsCircle46
+    100466: plantita_salto_bueno2:nurbsCircle47
+    100468: plantita_salto_bueno2:nurbsCircle48
+    100470: plantita_salto_bueno2:nurbsCircle49
+    100472: plantita_salto_bueno2:nurbsCircle5
+    100474: plantita_salto_bueno2:nurbsCircle50
+    100476: plantita_salto_bueno2:nurbsCircle51
+    100478: plantita_salto_bueno2:nurbsCircle52
+    100480: plantita_salto_bueno2:nurbsCircle53
+    100482: plantita_salto_bueno2:nurbsCircle54
+    100484: plantita_salto_bueno2:nurbsCircle55
+    100486: plantita_salto_bueno2:nurbsCircle56
+    100488: plantita_salto_bueno2:nurbsCircle57
+    100490: plantita_salto_bueno2:nurbsCircle58
+    100492: plantita_salto_bueno2:nurbsCircle59
+    100494: plantita_salto_bueno2:nurbsCircle6
+    100496: plantita_salto_bueno2:nurbsCircle60
+    100498: plantita_salto_bueno2:nurbsCircle61
+    100500: plantita_salto_bueno2:nurbsCircle62
+    100502: plantita_salto_bueno2:nurbsCircle63
+    100504: plantita_salto_bueno2:nurbsCircle64
+    100506: plantita_salto_bueno2:nurbsCircle65
+    100508: plantita_salto_bueno2:nurbsCircle66
+    100510: plantita_salto_bueno2:nurbsCircle67
+    100512: plantita_salto_bueno2:nurbsCircle68
+    100514: plantita_salto_bueno2:nurbsCircle69
+    100516: plantita_salto_bueno2:nurbsCircle7
+    100518: plantita_salto_bueno2:nurbsCircle70
+    100520: plantita_salto_bueno2:nurbsCircle71
+    100522: plantita_salto_bueno2:nurbsCircle72
+    100524: plantita_salto_bueno2:nurbsCircle73
+    100526: plantita_salto_bueno2:nurbsCircle74
+    100528: plantita_salto_bueno2:nurbsCircle75
+    100530: plantita_salto_bueno2:nurbsCircle76
+    100532: plantita_salto_bueno2:nurbsCircle77
+    100534: plantita_salto_bueno2:nurbsCircle78
+    100536: plantita_salto_bueno2:nurbsCircle79
+    100538: plantita_salto_bueno2:nurbsCircle8
+    100540: plantita_salto_bueno2:nurbsCircle80
+    100542: plantita_salto_bueno2:nurbsCircle81
+    100544: plantita_salto_bueno2:nurbsCircle82
+    100546: plantita_salto_bueno2:nurbsCircle9
+    100548: plantita_salto_bueno2:pCube6
+    100550: plantita_salto_bueno2:pCube7
+    100552: plantita_salto_bueno2:pCube8
+    100554: plantita_salto_bueno2:pCube9
+    100556: plantita_salto_bueno2:Petals
+    100558: plantita_salto_bueno2:Pistil
+    100560: plantita_salto_bueno2:polySurface10
+    100562: plantita_salto_bueno2:polySurface11
+    100564: plantita_salto_bueno2:polySurface3
+    100566: plantita_salto_bueno2:polySurface4
+    100568: plantita_salto_bueno2:polySurface5
+    100570: plantita_salto_bueno2:polySurface6
+    100572: plantita_salto_bueno2:polySurface7
+    100574: plantita_salto_bueno2:polySurface9
+    100576: pPlane1
+    400000: //RootNode
+    400002: grp_nurbsCircle1
+    400004: grp_nurbsCircle14
+    400006: grp_nurbsCircle15
+    400008: grp_nurbsCircle16
+    400010: grp_nurbsCircle17
+    400012: grp_nurbsCircle18
+    400014: grp_nurbsCircle19
+    400016: grp_nurbsCircle20
+    400018: ikHandle1
+    400020: ikHandle2
+    400022: joint2
+    400024: joint3
+    400026: joint4
+    400028: joint5
+    400030: joint6
+    400032: joint7
+    400034: Joint_Principal
+    400036: Joints
+    400038: nurbsCircle1
+    400040: nurbsCircle14
+    400042: nurbsCircle15
+    400044: nurbsCircle16
+    400046: nurbsCircle17
+    400048: nurbsCircle18
+    400050: nurbsCircle19
+    400052: nurbsCircle20
+    400054: plantita_salto_bueno2:Arrels
+    400056: plantita_salto_bueno2:Arrels 1
+    400058: plantita_salto_bueno2:defe_base
+    400060: plantita_salto_bueno2:defe_der_2
+    400062: plantita_salto_bueno2:defe_der_3
+    400064: plantita_salto_bueno2:defe_der_4
+    400066: plantita_salto_bueno2:defe_der_5
+    400068: plantita_salto_bueno2:defe_der_6
+    400070: plantita_salto_bueno2:defe_der_7
+    400072: plantita_salto_bueno2:defe_der_sec_1
+    400074: plantita_salto_bueno2:defe_der_sec_2
+    400076: plantita_salto_bueno2:defe_der_sec_3
+    400078: plantita_salto_bueno2:defe_der_sec_4
+    400080: plantita_salto_bueno2:defe_der_sec_5
+    400082: plantita_salto_bueno2:defe_der_sec_6
+    400084: plantita_salto_bueno2:defe_izq_10
+    400086: plantita_salto_bueno2:defe_izq_3
+    400088: plantita_salto_bueno2:defe_izq_4
+    400090: plantita_salto_bueno2:defe_izq_5
+    400092: plantita_salto_bueno2:defe_izq_6
+    400094: plantita_salto_bueno2:defe_izq_7
+    400096: plantita_salto_bueno2:defe_izq_8
+    400098: plantita_salto_bueno2:defe_izq_9
+    400100: plantita_salto_bueno2:Flor
+    400102: plantita_salto_bueno2:grp_nurbsCircle10
+    400104: plantita_salto_bueno2:grp_nurbsCircle11
+    400106: plantita_salto_bueno2:grp_nurbsCircle12
+    400108: plantita_salto_bueno2:grp_nurbsCircle2
+    400110: plantita_salto_bueno2:grp_nurbsCircle22
+    400112: plantita_salto_bueno2:grp_nurbsCircle23
+    400114: plantita_salto_bueno2:grp_nurbsCircle24
+    400116: plantita_salto_bueno2:grp_nurbsCircle25
+    400118: plantita_salto_bueno2:grp_nurbsCircle26
+    400120: plantita_salto_bueno2:grp_nurbsCircle27
+    400122: plantita_salto_bueno2:grp_nurbsCircle28
+    400124: plantita_salto_bueno2:grp_nurbsCircle29
+    400126: plantita_salto_bueno2:grp_nurbsCircle3
+    400128: plantita_salto_bueno2:grp_nurbsCircle30
+    400130: plantita_salto_bueno2:grp_nurbsCircle31
+    400132: plantita_salto_bueno2:grp_nurbsCircle32
+    400134: plantita_salto_bueno2:grp_nurbsCircle33
+    400136: plantita_salto_bueno2:grp_nurbsCircle34
+    400138: plantita_salto_bueno2:grp_nurbsCircle35
+    400140: plantita_salto_bueno2:grp_nurbsCircle36
+    400142: plantita_salto_bueno2:grp_nurbsCircle37
+    400144: plantita_salto_bueno2:grp_nurbsCircle38
+    400146: plantita_salto_bueno2:grp_nurbsCircle39
+    400148: plantita_salto_bueno2:grp_nurbsCircle4
+    400150: plantita_salto_bueno2:grp_nurbsCircle40
+    400152: plantita_salto_bueno2:grp_nurbsCircle41
+    400154: plantita_salto_bueno2:grp_nurbsCircle42
+    400156: plantita_salto_bueno2:grp_nurbsCircle43
+    400158: plantita_salto_bueno2:grp_nurbsCircle44
+    400160: plantita_salto_bueno2:grp_nurbsCircle45
+    400162: plantita_salto_bueno2:grp_nurbsCircle46
+    400164: plantita_salto_bueno2:grp_nurbsCircle47
+    400166: plantita_salto_bueno2:grp_nurbsCircle48
+    400168: plantita_salto_bueno2:grp_nurbsCircle49
+    400170: plantita_salto_bueno2:grp_nurbsCircle5
+    400172: plantita_salto_bueno2:grp_nurbsCircle50
+    400174: plantita_salto_bueno2:grp_nurbsCircle51
+    400176: plantita_salto_bueno2:grp_nurbsCircle52
+    400178: plantita_salto_bueno2:grp_nurbsCircle53
+    400180: plantita_salto_bueno2:grp_nurbsCircle54
+    400182: plantita_salto_bueno2:grp_nurbsCircle55
+    400184: plantita_salto_bueno2:grp_nurbsCircle56
+    400186: plantita_salto_bueno2:grp_nurbsCircle57
+    400188: plantita_salto_bueno2:grp_nurbsCircle58
+    400190: plantita_salto_bueno2:grp_nurbsCircle59
+    400192: plantita_salto_bueno2:grp_nurbsCircle6
+    400194: plantita_salto_bueno2:grp_nurbsCircle60
+    400196: plantita_salto_bueno2:grp_nurbsCircle61
+    400198: plantita_salto_bueno2:grp_nurbsCircle62
+    400200: plantita_salto_bueno2:grp_nurbsCircle63
+    400202: plantita_salto_bueno2:grp_nurbsCircle64
+    400204: plantita_salto_bueno2:grp_nurbsCircle65
+    400206: plantita_salto_bueno2:grp_nurbsCircle66
+    400208: plantita_salto_bueno2:grp_nurbsCircle67
+    400210: plantita_salto_bueno2:grp_nurbsCircle68
+    400212: plantita_salto_bueno2:grp_nurbsCircle69
+    400214: plantita_salto_bueno2:grp_nurbsCircle7
+    400216: plantita_salto_bueno2:grp_nurbsCircle70
+    400218: plantita_salto_bueno2:grp_nurbsCircle71
+    400220: plantita_salto_bueno2:grp_nurbsCircle72
+    400222: plantita_salto_bueno2:grp_nurbsCircle73
+    400224: plantita_salto_bueno2:grp_nurbsCircle74
+    400226: plantita_salto_bueno2:grp_nurbsCircle75
+    400228: plantita_salto_bueno2:grp_nurbsCircle76
+    400230: plantita_salto_bueno2:grp_nurbsCircle77
+    400232: plantita_salto_bueno2:grp_nurbsCircle78
+    400234: plantita_salto_bueno2:grp_nurbsCircle79
+    400236: plantita_salto_bueno2:grp_nurbsCircle8
+    400238: plantita_salto_bueno2:grp_nurbsCircle80
+    400240: plantita_salto_bueno2:grp_nurbsCircle81
+    400242: plantita_salto_bueno2:grp_nurbsCircle82
+    400244: plantita_salto_bueno2:grp_nurbsCircle9
+    400246: plantita_salto_bueno2:joint1
+    400248: plantita_salto_bueno2:joint10
+    400250: plantita_salto_bueno2:joint11
+    400252: plantita_salto_bueno2:joint12
+    400254: plantita_salto_bueno2:joint13
+    400256: plantita_salto_bueno2:joint14
+    400258: plantita_salto_bueno2:joint15
+    400260: plantita_salto_bueno2:joint16
+    400262: plantita_salto_bueno2:joint17
+    400264: plantita_salto_bueno2:joint18
+    400266: plantita_salto_bueno2:joint19
+    400268: plantita_salto_bueno2:joint2
+    400270: plantita_salto_bueno2:joint2 1
+    400272: plantita_salto_bueno2:joint2 2
+    400274: plantita_salto_bueno2:joint2 3
+    400276: plantita_salto_bueno2:joint2 4
+    400278: plantita_salto_bueno2:joint2 5
+    400280: plantita_salto_bueno2:joint2 6
+    400282: plantita_salto_bueno2:joint20
+    400284: plantita_salto_bueno2:joint21
+    400286: plantita_salto_bueno2:joint22
+    400288: plantita_salto_bueno2:joint23
+    400290: plantita_salto_bueno2:joint24
+    400292: plantita_salto_bueno2:joint25
+    400294: plantita_salto_bueno2:joint26
+    400296: plantita_salto_bueno2:joint27
+    400298: plantita_salto_bueno2:joint28
+    400300: plantita_salto_bueno2:joint29
+    400302: plantita_salto_bueno2:joint3
+    400304: plantita_salto_bueno2:joint3 1
+    400306: plantita_salto_bueno2:joint3 2
+    400308: plantita_salto_bueno2:joint3 3
+    400310: plantita_salto_bueno2:joint3 4
+    400312: plantita_salto_bueno2:joint3 5
+    400314: plantita_salto_bueno2:joint3 6
+    400316: plantita_salto_bueno2:joint30
+    400318: plantita_salto_bueno2:joint31
+    400320: plantita_salto_bueno2:joint32
+    400322: plantita_salto_bueno2:joint33
+    400324: plantita_salto_bueno2:joint34
+    400326: plantita_salto_bueno2:joint35
+    400328: plantita_salto_bueno2:joint36
+    400330: plantita_salto_bueno2:joint37
+    400332: plantita_salto_bueno2:joint38
+    400334: plantita_salto_bueno2:joint39
+    400336: plantita_salto_bueno2:joint4
+    400338: plantita_salto_bueno2:joint4 1
+    400340: plantita_salto_bueno2:joint4 2
+    400342: plantita_salto_bueno2:joint4 3
+    400344: plantita_salto_bueno2:joint4 4
+    400346: plantita_salto_bueno2:joint4 5
+    400348: plantita_salto_bueno2:joint4 6
+    400350: plantita_salto_bueno2:joint40
+    400352: plantita_salto_bueno2:joint41
+    400354: plantita_salto_bueno2:joint5
+    400356: plantita_salto_bueno2:joint5 1
+    400358: plantita_salto_bueno2:joint5 2
+    400360: plantita_salto_bueno2:joint5 3
+    400362: plantita_salto_bueno2:joint5 4
+    400364: plantita_salto_bueno2:joint5 5
+    400366: plantita_salto_bueno2:joint5 6
+    400368: plantita_salto_bueno2:joint6
+    400370: plantita_salto_bueno2:joint6 1
+    400372: plantita_salto_bueno2:joint6 2
+    400374: plantita_salto_bueno2:joint6 3
+    400376: plantita_salto_bueno2:joint6 4
+    400378: plantita_salto_bueno2:joint6 5
+    400380: plantita_salto_bueno2:joint6 6
+    400382: plantita_salto_bueno2:joint6 7
+    400384: plantita_salto_bueno2:joint7
+    400386: plantita_salto_bueno2:joint7 1
+    400388: plantita_salto_bueno2:joint7 2
+    400390: plantita_salto_bueno2:joint7 3
+    400392: plantita_salto_bueno2:joint7 4
+    400394: plantita_salto_bueno2:joint7 5
+    400396: plantita_salto_bueno2:joint7 6
+    400398: plantita_salto_bueno2:joint7 7
+    400400: plantita_salto_bueno2:joint8
+    400402: plantita_salto_bueno2:joint9
+    400404: plantita_salto_bueno2:nurbsCircle10
+    400406: plantita_salto_bueno2:nurbsCircle11
+    400408: plantita_salto_bueno2:nurbsCircle12
+    400410: plantita_salto_bueno2:nurbsCircle2
+    400412: plantita_salto_bueno2:nurbsCircle22
+    400414: plantita_salto_bueno2:nurbsCircle23
+    400416: plantita_salto_bueno2:nurbsCircle24
+    400418: plantita_salto_bueno2:nurbsCircle25
+    400420: plantita_salto_bueno2:nurbsCircle26
+    400422: plantita_salto_bueno2:nurbsCircle27
+    400424: plantita_salto_bueno2:nurbsCircle28
+    400426: plantita_salto_bueno2:nurbsCircle29
+    400428: plantita_salto_bueno2:nurbsCircle3
+    400430: plantita_salto_bueno2:nurbsCircle30
+    400432: plantita_salto_bueno2:nurbsCircle31
+    400434: plantita_salto_bueno2:nurbsCircle32
+    400436: plantita_salto_bueno2:nurbsCircle33
+    400438: plantita_salto_bueno2:nurbsCircle34
+    400440: plantita_salto_bueno2:nurbsCircle35
+    400442: plantita_salto_bueno2:nurbsCircle36
+    400444: plantita_salto_bueno2:nurbsCircle37
+    400446: plantita_salto_bueno2:nurbsCircle38
+    400448: plantita_salto_bueno2:nurbsCircle39
+    400450: plantita_salto_bueno2:nurbsCircle4
+    400452: plantita_salto_bueno2:nurbsCircle40
+    400454: plantita_salto_bueno2:nurbsCircle41
+    400456: plantita_salto_bueno2:nurbsCircle42
+    400458: plantita_salto_bueno2:nurbsCircle43
+    400460: plantita_salto_bueno2:nurbsCircle44
+    400462: plantita_salto_bueno2:nurbsCircle45
+    400464: plantita_salto_bueno2:nurbsCircle46
+    400466: plantita_salto_bueno2:nurbsCircle47
+    400468: plantita_salto_bueno2:nurbsCircle48
+    400470: plantita_salto_bueno2:nurbsCircle49
+    400472: plantita_salto_bueno2:nurbsCircle5
+    400474: plantita_salto_bueno2:nurbsCircle50
+    400476: plantita_salto_bueno2:nurbsCircle51
+    400478: plantita_salto_bueno2:nurbsCircle52
+    400480: plantita_salto_bueno2:nurbsCircle53
+    400482: plantita_salto_bueno2:nurbsCircle54
+    400484: plantita_salto_bueno2:nurbsCircle55
+    400486: plantita_salto_bueno2:nurbsCircle56
+    400488: plantita_salto_bueno2:nurbsCircle57
+    400490: plantita_salto_bueno2:nurbsCircle58
+    400492: plantita_salto_bueno2:nurbsCircle59
+    400494: plantita_salto_bueno2:nurbsCircle6
+    400496: plantita_salto_bueno2:nurbsCircle60
+    400498: plantita_salto_bueno2:nurbsCircle61
+    400500: plantita_salto_bueno2:nurbsCircle62
+    400502: plantita_salto_bueno2:nurbsCircle63
+    400504: plantita_salto_bueno2:nurbsCircle64
+    400506: plantita_salto_bueno2:nurbsCircle65
+    400508: plantita_salto_bueno2:nurbsCircle66
+    400510: plantita_salto_bueno2:nurbsCircle67
+    400512: plantita_salto_bueno2:nurbsCircle68
+    400514: plantita_salto_bueno2:nurbsCircle69
+    400516: plantita_salto_bueno2:nurbsCircle7
+    400518: plantita_salto_bueno2:nurbsCircle70
+    400520: plantita_salto_bueno2:nurbsCircle71
+    400522: plantita_salto_bueno2:nurbsCircle72
+    400524: plantita_salto_bueno2:nurbsCircle73
+    400526: plantita_salto_bueno2:nurbsCircle74
+    400528: plantita_salto_bueno2:nurbsCircle75
+    400530: plantita_salto_bueno2:nurbsCircle76
+    400532: plantita_salto_bueno2:nurbsCircle77
+    400534: plantita_salto_bueno2:nurbsCircle78
+    400536: plantita_salto_bueno2:nurbsCircle79
+    400538: plantita_salto_bueno2:nurbsCircle8
+    400540: plantita_salto_bueno2:nurbsCircle80
+    400542: plantita_salto_bueno2:nurbsCircle81
+    400544: plantita_salto_bueno2:nurbsCircle82
+    400546: plantita_salto_bueno2:nurbsCircle9
+    400548: plantita_salto_bueno2:pCube6
+    400550: plantita_salto_bueno2:pCube7
+    400552: plantita_salto_bueno2:pCube8
+    400554: plantita_salto_bueno2:pCube9
+    400556: plantita_salto_bueno2:Petals
+    400558: plantita_salto_bueno2:Pistil
+    400560: plantita_salto_bueno2:polySurface10
+    400562: plantita_salto_bueno2:polySurface11
+    400564: plantita_salto_bueno2:polySurface3
+    400566: plantita_salto_bueno2:polySurface4
+    400568: plantita_salto_bueno2:polySurface5
+    400570: plantita_salto_bueno2:polySurface6
+    400572: plantita_salto_bueno2:polySurface7
+    400574: plantita_salto_bueno2:polySurface9
+    400576: pPlane1
+    2100000: plantita_salto_bueno2_lambert2
+    2100002: lambert1
+    2300000: pPlane1
+    3300000: pPlane1
+    4300000: plantita_salto_bueno2:polySurface4
+    4300002: plantita_salto_bueno2:polySurface6
+    4300004: plantita_salto_bueno2:pCube9
+    4300006: plantita_salto_bueno2:polySurface5
+    4300008: plantita_salto_bueno2:polySurface3
+    4300010: plantita_salto_bueno2:polySurface7
+    4300012: plantita_salto_bueno2:polySurface9
+    4300014: plantita_salto_bueno2:polySurface11
+    4300016: plantita_salto_bueno2:polySurface10
+    4300018: plantita_salto_bueno2:pCube8
+    4300020: plantita_salto_bueno2:pCube6
+    4300022: plantita_salto_bueno2:pCube7
+    4300024: plantita_salto_bueno2:Arrels
+    4300026: pPlane1
+    7400000: Take 001
+    9500000: //RootNode
+    13700000: plantita_salto_bueno2:Arrels 1
+    13700002: plantita_salto_bueno2:pCube6
+    13700004: plantita_salto_bueno2:pCube7
+    13700006: plantita_salto_bueno2:pCube8
+    13700008: plantita_salto_bueno2:pCube9
+    13700010: plantita_salto_bueno2:polySurface10
+    13700012: plantita_salto_bueno2:polySurface11
+    13700014: plantita_salto_bueno2:polySurface3
+    13700016: plantita_salto_bueno2:polySurface4
+    13700018: plantita_salto_bueno2:polySurface5
+    13700020: plantita_salto_bueno2:polySurface6
+    13700022: plantita_salto_bueno2:polySurface7
+    13700024: plantita_salto_bueno2:polySurface9
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 0.01
+    hasPreviousCalculatedGlobalScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
